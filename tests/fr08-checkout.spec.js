@@ -30,6 +30,8 @@ for (const tc of cases('fr08-checkout.json')) {
     await expect(page).toHaveURL(`${base}/checkout`);
     await expect(page.getByRole('heading', { level: 2 })).toBeVisible();
     await expect(page.getByText(tc.items[0].name, { exact: false }).first()).toBeVisible();
+    const expectedLineCount = tc.items.reduce((count, item) => count + item.quantity, 0);
+    await expect(page.locator('ul li')).toHaveCount(expectedLineCount);
     const totalInput = page.locator('input[type=number]').first();
     await expect(totalInput).toHaveValue(String(tc.expectedTotal));
     if (tc.probeEditableTotal) {
