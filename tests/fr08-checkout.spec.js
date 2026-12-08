@@ -44,6 +44,7 @@ for (const tc of cases('fr08-checkout.json')) {
     }
     await page.locator('button').last().click();
     await expect.poll(() => checkoutPayload).toBeTruthy();
+    expect(checkoutPayload.items).toHaveLength(expectedLineCount);
     expect(checkoutPayload.total_amount).toBe(tc.expectedTotal);
     await expect(page.locator('h2.text-green-600')).toBeVisible();
   });
