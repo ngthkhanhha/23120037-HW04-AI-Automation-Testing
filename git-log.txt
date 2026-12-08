@@ -1,4 +1,5 @@
-﻿7c736f7 Verify run metadata is visible during feature tests
+﻿0558698 Finalize HW04 reports and stabilize test fixtures
+7c736f7 Verify run metadata is visible during feature tests
 02a8906 Wait for category creation before asserting and reusing it
 62ce715 Assert seeded category appears in admin list
 f25f358 Verify checkout request contains every cart item
