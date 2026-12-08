@@ -49,6 +49,8 @@ for (const tc of cases('fr14-categories.json')) {
     await nameInput.fill(uniqueName);
     await addButton.click();
     const row = page.locator('table tbody tr').filter({ hasText: uniqueName });
+    await expect(row.first()).toBeVisible();
+    await expect(row.first().locator('td').first()).toHaveText(/^#\d+$/);
     if (tc.action === 'create-twice') {
       await expect(page.getByText(uniqueName, { exact: true })).toBeVisible();
       await nameInput.fill(uniqueName);
@@ -57,7 +59,6 @@ for (const tc of cases('fr14-categories.json')) {
       await row.first().getByRole('button').click();
       await row.first().getByRole('button').click();
     } else if (tc.action === 'create-delete') {
-      await expect(row).toBeVisible();
       await row.getByRole('button').click();
       await expect(page.getByText(uniqueName, { exact: true })).toHaveCount(0);
     } else {
