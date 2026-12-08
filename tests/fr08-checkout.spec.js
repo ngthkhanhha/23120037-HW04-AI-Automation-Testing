@@ -1,5 +1,5 @@
 import { test, expect } from '@playwright/test';
-import { cases, runTimestamp, studentId, tagRun } from './support.js';
+import { cases, runTimestamp, studentId, tagRun, verifyRunTag } from './support.js';
 
 for (const tc of cases('fr08-checkout.json')) {
   test(`${tc.id} ${tc.kind} | Run by: ${studentId} | ${runTimestamp}`, async ({ page }, testInfo) => {
@@ -15,6 +15,7 @@ for (const tc of cases('fr08-checkout.json')) {
       await route.fulfill({ status: 200, json: { message: 'accepted', orderId: 1000 + Number(tc.id.slice(1)) } });
     });
     await page.goto(`${base}/login`);
+    await verifyRunTag(page);
     const fields = page.locator('form input');
     await fields.nth(0).fill('test@eshop.com');
     await fields.nth(1).fill('Test1234!');

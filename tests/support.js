@@ -30,6 +30,11 @@ export async function tagRun(page) {
     }, { once: true });
   }, studentId);
 }
+export async function verifyRunTag(page) {
+  await expect(page.locator('[data-test-run="true"]')).toHaveText(
+    new RegExp(`^Run by: ${studentId} \\| \\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}\\.\\d{3}Z$`),
+  );
+}
 export async function assertVisibleText(page, text) {
   await expect(page.getByText(text, { exact: false }).first()).toBeVisible();
 }

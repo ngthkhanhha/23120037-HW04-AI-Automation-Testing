@@ -1,5 +1,5 @@
 import { test, expect } from '@playwright/test';
-import { cases, resetLockout, readLockout, runTimestamp, studentId, tagRun } from './support.js';
+import { cases, resetLockout, readLockout, runTimestamp, studentId, tagRun, verifyRunTag } from './support.js';
 
 const base = process.env.WEB_URL || 'http://localhost:5173';
 for (const tc of cases('fr02-login.json')) {
@@ -7,6 +7,7 @@ for (const tc of cases('fr02-login.json')) {
     await tagRun(page);
     await resetLockout(tc.email);
     await page.goto(`${base}/login`);
+    await verifyRunTag(page);
     const fields = page.locator('form input');
     if (tc.expected === 'lockout') {
       try {

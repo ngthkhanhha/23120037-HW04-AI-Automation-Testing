@@ -1,5 +1,5 @@
 import { test, expect } from '@playwright/test';
-import { cases, resetLockout, runTimestamp, studentId, tagRun } from './support.js';
+import { cases, resetLockout, runTimestamp, studentId, tagRun, verifyRunTag } from './support.js';
 
 for (const tc of cases('fr14-categories.json')) {
   test(`${tc.id} ${tc.kind} | Run by: ${studentId} | ${runTimestamp}`, async ({ page }, testInfo) => {
@@ -8,6 +8,7 @@ for (const tc of cases('fr14-categories.json')) {
     const uniqueName = tc.name ? `${tc.name}-${Date.now()}-${Math.floor(Math.random() * 10000)}` : '';
     await resetLockout(process.env.ADMIN_EMAIL || 'admin@eshop.com');
     await page.goto(base);
+    await verifyRunTag(page);
     if (await page.getByRole('button', { name: 'Login' }).count()) {
       await page.getByPlaceholder('Email').fill(process.env.ADMIN_EMAIL || 'admin@eshop.com');
       await page.getByPlaceholder('Password').fill(process.env.ADMIN_PASSWORD || 'Admin123!');
