@@ -1,16 +1,16 @@
 import { existsSync, readFileSync } from 'node:fs';
 import { createRequire } from 'node:module';
-import { resolve } from 'node:path';
+import { resolve as pathResolve } from 'node:path';
 import { expect, test } from '@playwright/test';
 
 const candidates = [
   process.env.ESHOP_DIR,
-  resolve(process.cwd(), 'eshop-sut'),
-  resolve(process.cwd(), '..', 'eshop-sut')
+  pathResolve(process.cwd(), 'eshop-sut'),
+  pathResolve(process.cwd(), '..', 'eshop-sut')
 ].filter(Boolean);
-export const sutDir = candidates.find(path => existsSync(resolve(path, 'backend/package.json')));
+export const sutDir = candidates.find(path => existsSync(pathResolve(path, 'backend/package.json')));
 if (!sutDir) throw new Error('EShop SUT not found. Set ESHOP_DIR to the EShop repository path.');
-const backendRequire = createRequire(resolve(sutDir, 'backend/package.json'));
+const backendRequire = createRequire(pathResolve(sutDir, 'backend/package.json'));
 const sqlite3 = backendRequire('sqlite3').verbose();
 
 export const studentId = process.env.STUDENT_ID || '23120037';
@@ -40,7 +40,7 @@ export async function assertVisibleText(page, text) {
 }
 export function resetLockout(email) {
   return new Promise((resolve, reject) => {
-    const db = new sqlite3.Database(resolve(sutDir, 'backend/database.sqlite'));
+    const db = new sqlite3.Database(pathResolve(sutDir, 'backend/database.sqlite'));
     db.run('UPDATE users SET login_attempts = 0, locked_until = NULL WHERE email = ?', [email], (error) => {
       db.close();
       if (error) reject(error); else resolve();
@@ -49,7 +49,7 @@ export function resetLockout(email) {
 }
 export function readLockout(email) {
   return new Promise((resolve, reject) => {
-    const db = new sqlite3.Database(resolve(sutDir, 'backend/database.sqlite'));
+    const db = new sqlite3.Database(pathResolve(sutDir, 'backend/database.sqlite'));
     db.get('SELECT login_attempts, locked_until FROM users WHERE email = ?', [email], (error, row) => {
       db.close();
       if (error) reject(error); else resolve(row);

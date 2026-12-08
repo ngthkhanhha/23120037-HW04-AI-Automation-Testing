@@ -42,8 +42,8 @@ Test input is stored outside the scripts in `test-data/fr02-login.json`, `test-d
 ## Deliverables still requiring real student action
 
 1. Review the nine HTML reports and add any remaining observed-results detail to the report.
-2. Create a public GitHub repository and maintain at least eight meaningful commits that modify test scripts. Export the real commit log to `git-log.txt`.
-3. Add both bug reports with screenshots to the class GitHub Issues repository.
+2. The public repository is [23120037-HW04-AI-Automation-Testing](https://github.com/ngthkhanhha/23120037-HW04-AI-Automation-Testing); it has eight meaningful commits that modify test scripts. The real history is in `git-log.txt`.
+3. Add the bug reports with screenshots to the class GitHub Issues repository.
 4. Record and upload the Vietnamese 5+ minute demo with a real browser run, report review, one narrated script fix, and face camera or `whoami` plus `hostname`; add the unlisted URL.
 5. Complete the self-assessment table and package the required ZIP. The report, audit and critique PDFs are already generated alongside their Markdown sources.
 
@@ -59,7 +59,7 @@ Test input is stored outside the scripts in `test-data/fr02-login.json`, `test-d
 | **Total** | **100** | |
 
 Demo video: **pending**  
-Public GitHub repository: **pending**
+Public GitHub repository: https://github.com/ngthkhanhha/23120037-HW04-AI-Automation-Testing
 
 Reusable skill: [`agent-skills/playwright-matrix-testing/SKILL.md`](agent-skills/playwright-matrix-testing/SKILL.md). The required video demonstration of the skill remains pending.
 

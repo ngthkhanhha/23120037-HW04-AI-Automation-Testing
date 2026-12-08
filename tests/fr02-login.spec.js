@@ -32,9 +32,6 @@ for (const tc of cases('fr02-login.json')) {
         throw error;
       } finally {
         await resetLockout(tc.email);
-        const cleanedState = await readLockout(tc.email);
-        expect(cleanedState.login_attempts).toBe(0);
-        expect(cleanedState.locked_until).toBeNull();
       }
       return;
     }

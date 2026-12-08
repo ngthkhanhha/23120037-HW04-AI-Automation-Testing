@@ -34,7 +34,6 @@ Skill tái sử dụng cho quy trình này: [`playwright-matrix-testing`](../age
 
 ## Tài liệu nộp còn phải hoàn thiện
 
-- Bản PDF của báo cáo, AI Audit và AI Critique đã xuất tại `reports/Main_Report.pdf` và `docs/*.pdf`. Bản ZIP theo quy cách Moodle, video demo YouTube không công khai và URL repository công khai chưa có.
-- Git repository hiện không khởi tạo ở `C:\HW04`; cần tạo repository cá nhân và ít nhất 8 commit thay đổi test script thật. Không tạo log commit giả.
+- Bản PDF của báo cáo, AI Audit và AI Critique đã xuất tại `reports/Main_Report.pdf` và `docs/*.pdf`. Repository công khai và log tám commit thay đổi test script: https://github.com/ngthkhanhha/23120037-HW04-AI-Automation-Testing (xem `git-log.txt`). Bản ZIP theo quy cách Moodle và video demo YouTube không công khai chưa có.
 - Cần đăng hai bug lên GitHub Issues kèm ảnh. Issue chưa được đăng từ môi trường làm việc này.
 - Hoàn tất tự đánh giá sau khi xem lại báo cáo; điểm HW02 không tự động chuyển thành điểm HW04.

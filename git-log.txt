@@ -1,0 +1,9 @@
+﻿7c736f7 Verify run metadata is visible during feature tests
+02a8906 Wait for category creation before asserting and reusing it
+62ce715 Assert seeded category appears in admin list
+f25f358 Verify checkout request contains every cart item
+be1f556 Assert checkout shows every cart item
+b603957 Verify lockout fixture cleanup after boundary test
+2013585 Check login errors do not leak credentials
+525de9c Add HW04 automation suite and evidence
+f9a6e9b Initial commit
