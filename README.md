@@ -64,6 +64,7 @@ Public GitHub repository: https://github.com/ngthkhanhha/23120037-HW04-AI-Automa
 Reusable skill: [`agent-skills/playwright-matrix-testing/SKILL.md`](agent-skills/playwright-matrix-testing/SKILL.md). The required video demonstration of the skill remains pending.
 
 Vietnamese recording outline: [`docs/VIDEO_DEMO_GUIDE.md`](docs/VIDEO_DEMO_GUIDE.md).
+Detailed six-minute Vietnamese voice script: [`docs/VIDEO_DEMO_SCRIPT.md`](docs/VIDEO_DEMO_SCRIPT.md).
 
 ## AI use record
 
