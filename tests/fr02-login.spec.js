@@ -47,6 +47,9 @@ for (const tc of cases('fr02-login.json')) {
       await expect.poll(() => page.evaluate(() => localStorage.getItem('token'))).not.toBeNull();
     } else {
       await expect(page.locator('.bg-red-100')).toBeVisible();
+      for (const secret of [tc.email, tc.password].filter(Boolean)) {
+        await expect(page.locator('.bg-red-100')).not.toContainText(secret);
+      }
       await expect(page).toHaveURL(/\/login$/);
       await expect.poll(() => page.evaluate(() => localStorage.getItem('token'))).toBeNull();
     }
