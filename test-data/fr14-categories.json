@@ -1,0 +1,14 @@
+[
+  {"id":"A01","kind":"list-seeded","name":"","action":"list","expectPresent":true},
+  {"id":"A02","kind":"create-unique","name":"HW4-A02-Category","action":"create","expectPresent":true},
+  {"id":"A03","kind":"create-unicode","name":"HW4-Điện thoại","action":"create","expectPresent":true},
+  {"id":"A04","kind":"create-with-spaces","name":"HW4 Category Spaces","action":"create","expectPresent":true},
+  {"id":"A05","kind":"create-long-name","name":"HW4-Long-Category-Name-ABCDEFGHIJKLMNOPQRSTUVWXYZ-0123456789","action":"create","expectPresent":true},
+  {"id":"A06","kind":"empty-name","name":"","action":"empty-submit","expectPresent":false},
+  {"id":"A07","kind":"whitespace-name","name":"   ","action":"create","expectPresent":false},
+  {"id":"A08","kind":"duplicate-name","name":"HW4-A08-Duplicate","action":"create-twice","expectPresent":true},
+  {"id":"A09","kind":"delete-created","name":"HW4-A09-Delete","action":"create-delete","expectPresent":false},
+  {"id":"A10","kind":"refresh-persistence","name":"HW4-A10-Persist","action":"create-refresh","expectPresent":true},
+  {"id":"A11","kind":"xss-safe-render","name":"<script>window.hw4xss=1</script>","action":"create","expectPresent":true},
+  {"id":"A12","kind":"sql-shaped-name","name":"HW4' OR '1'='1","action":"create","expectPresent":true}
+]

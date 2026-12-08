@@ -1,0 +1,14 @@
+[
+  {"id":"L01","kind":"valid","email":"test@eshop.com","password":"Test1234!","expected":"success"},
+  {"id":"L02","kind":"wrong-password","email":"test@eshop.com","password":"wrong-pass","expected":"failure"},
+  {"id":"L03","kind":"unknown-user","email":"missing-hw4-03@example.com","password":"Test1234!","expected":"failure"},
+  {"id":"L04","kind":"empty-email","email":"","password":"Test1234!","expected":"required"},
+  {"id":"L05","kind":"empty-password","email":"test@eshop.com","password":"","expected":"required"},
+  {"id":"L06","kind":"both-empty","email":"","password":"","expected":"required"},
+  {"id":"L07","kind":"email-without-domain","email":"invalid-email","password":"Test1234!","expected":"failure"},
+  {"id":"L08","kind":"email-without-at","email":"invalid.example.com","password":"Test1234!","expected":"failure"},
+  {"id":"L09","kind":"email-with-space","email":" test@eshop.com ","password":"Test1234!","expected":"failure"},
+  {"id":"L10","kind":"case-variant-email","email":"TEST@ESHOP.COM","password":"Test1234!","expected":"failure"},
+  {"id":"L11","kind":"password-case-sensitive","email":"test@eshop.com","password":"test1234!","expected":"failure"},
+  {"id":"L12","kind":"three-failures-lockout","email":"test@eshop.com","password":"wrong-pass","expected":"lockout"}
+]

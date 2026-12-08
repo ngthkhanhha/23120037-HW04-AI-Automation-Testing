@@ -1,0 +1,14 @@
+[
+  {"id":"C01","kind":"single-item","items":[{"id":1,"name":"Phone Alpha","price":100000,"quantity":1}],"expectedTotal":100000},
+  {"id":"C02","kind":"single-item-quantity-two","items":[{"id":1,"name":"Phone Alpha","price":100000,"quantity":2}],"expectedTotal":200000},
+  {"id":"C03","kind":"two-distinct-items","items":[{"id":1,"name":"Phone Alpha","price":100000,"quantity":1},{"id":2,"name":"Laptop Beta","price":250000,"quantity":1}],"expectedTotal":350000},
+  {"id":"C04","kind":"three-items","items":[{"id":1,"name":"Phone Alpha","price":100000,"quantity":1},{"id":2,"name":"Laptop Beta","price":250000,"quantity":1},{"id":3,"name":"Mouse Gamma","price":50000,"quantity":1}],"expectedTotal":400000},
+  {"id":"C05","kind":"large-quantity","items":[{"id":1,"name":"Phone Alpha","price":100000,"quantity":5}],"expectedTotal":500000},
+  {"id":"C06","kind":"decimal-price","items":[{"id":1,"name":"Item Decimal","price":99.5,"quantity":2}],"expectedTotal":199},
+  {"id":"C07","kind":"zero-price","items":[{"id":1,"name":"Item Zero","price":0,"quantity":1}],"expectedTotal":0},
+  {"id":"C08","kind":"large-total","items":[{"id":1,"name":"Premium Item","price":99999999,"quantity":2}],"expectedTotal":199999998},
+  {"id":"C09","kind":"empty-cart","items":[],"expectedTotal":0},
+  {"id":"C10","kind":"unicode-name","items":[{"id":1,"name":"Điện thoại thử nghiệm","price":123456,"quantity":1}],"expectedTotal":123456},
+  {"id":"C11","kind":"duplicate-products","items":[{"id":1,"name":"Phone Alpha","price":100000,"quantity":1},{"id":1,"name":"Phone Alpha","price":100000,"quantity":2}],"expectedTotal":300000},
+  {"id":"C12","kind":"forged-total-review","items":[{"id":1,"name":"Phone Alpha","price":100000,"quantity":1}],"expectedTotal":100000,"probeEditableTotal":99999}
+]

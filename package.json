@@ -1,0 +1,15 @@
+{
+  "name": "23120037-hw04-automation",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test:matrix": "node scripts/run-matrix.mjs",
+    "reports:pdf": "node scripts/render-report-pdfs.mjs"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.56.1"
+  },
+  "dependencies": {
+    "marked": "^18.4.1"
+  }
+}
