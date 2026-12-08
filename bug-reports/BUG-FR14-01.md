@@ -27,4 +27,4 @@ The application adds another category row with an empty name. The automated row-
 
 ![Screenshot captured by the failing Playwright test](evidence/FR14-empty-category-accepted.png)
 
-**GitHub Issue:** not yet created; add this report and the screenshot to the class issue repository before submission.
+**GitHub Issue:** [BUG-FR14-01 #3](https://github.com/ngthkhanhha/23120037-HW04-AI-Automation-Testing/issues/3) (public, screenshot attached).

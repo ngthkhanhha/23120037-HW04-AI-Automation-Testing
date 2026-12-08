@@ -43,7 +43,7 @@ Test input is stored outside the scripts in `test-data/fr02-login.json`, `test-d
 
 1. Review the nine HTML reports and add any remaining observed-results detail to the report.
 2. The public repository is [23120037-HW04-AI-Automation-Testing](https://github.com/ngthkhanhha/23120037-HW04-AI-Automation-Testing); it has nine commits that modify test scripts. The real history is in `git-log.txt`.
-3. Add the three bug reports with screenshots to the GitHub Issues repository (destination not yet confirmed).
+3. Public GitHub Issues with screenshots: [FR-02 #1](https://github.com/ngthkhanhha/23120037-HW04-AI-Automation-Testing/issues/1), [FR-08 #2](https://github.com/ngthkhanhha/23120037-HW04-AI-Automation-Testing/issues/2), [FR-14 #3](https://github.com/ngthkhanhha/23120037-HW04-AI-Automation-Testing/issues/3).
 4. Record and upload the Vietnamese 5+ minute demo with a real browser run, report review, one narrated script fix, and face camera or `whoami` plus `hostname`; add the unlisted URL.
 5. Review the AI Audit and Critique, complete the self-assessment table, and replace the draft ZIP filename with the chosen self-assessed grade.
 

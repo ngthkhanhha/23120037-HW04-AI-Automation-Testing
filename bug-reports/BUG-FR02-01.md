@@ -26,4 +26,4 @@ After the first failed login, `login_attempts` becomes 2 and `locked_until` is s
 
 ![Screenshot captured by the failing Playwright test](evidence/FR02-login-attempt-counter.png)
 
-**GitHub Issue:** not yet created; add this report and the screenshot to the class issue repository before submission.
+**GitHub Issue:** [BUG-FR02-01 #1](https://github.com/ngthkhanhha/23120037-HW04-AI-Automation-Testing/issues/1) (public, screenshot attached).

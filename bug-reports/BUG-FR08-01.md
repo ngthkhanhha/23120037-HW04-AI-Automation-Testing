@@ -25,4 +25,4 @@ The input accepts a different value. The data-driven test attempted to replace 1
 
 ![Screenshot captured by the failing Playwright test](evidence/FR08-editable-checkout-total.png)
 
-**GitHub Issue:** not yet created; add this report and screenshot to the class issue repository before submission.
+**GitHub Issue:** [BUG-FR08-01 #2](https://github.com/ngthkhanhha/23120037-HW04-AI-Automation-Testing/issues/2) (public, screenshot attached).
