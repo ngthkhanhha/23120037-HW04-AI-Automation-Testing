@@ -20,6 +20,7 @@ for (const tc of cases('fr14-categories.json')) {
     if (tc.action === 'list') {
       await expect(page.getByRole('heading', { level: 2 })).toBeVisible();
       await expect.poll(() => page.locator('table tbody tr').count()).toBeGreaterThan(0);
+      await expect(page.getByText('Laptop', { exact: true })).toBeVisible();
       return;
     }
     if (tc.action === 'empty-submit') {
