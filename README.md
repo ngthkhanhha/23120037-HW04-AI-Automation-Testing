@@ -44,7 +44,7 @@ Test input is stored outside the scripts in `test-data/fr02-login.json`, `test-d
 1. Review the nine HTML reports and add any remaining observed-results detail to the report.
 2. The public repository is [23120037-HW04-AI-Automation-Testing](https://github.com/ngthkhanhha/23120037-HW04-AI-Automation-Testing); it has nine commits that modify test scripts. The real history is in `git-log.txt`.
 3. Public GitHub Issues with screenshots: [FR-02 #1](https://github.com/ngthkhanhha/23120037-HW04-AI-Automation-Testing/issues/1), [FR-08 #2](https://github.com/ngthkhanhha/23120037-HW04-AI-Automation-Testing/issues/2), [FR-14 #3](https://github.com/ngthkhanhha/23120037-HW04-AI-Automation-Testing/issues/3).
-4. Demo video was skipped at the your request; no video score or URL is claimed. A Vietnamese recording guide and script are included for reference.
+4. Demo video was skipped at the student request; no video score or URL is claimed. Video script files are omitted from this package.
 5. Review the AI Audit and Critique before submission.
 
 ## Self-assessment (student estimate; instructor assigns the final grade)
@@ -63,8 +63,6 @@ Public GitHub repository: https://github.com/ngthkhanhha/23120037-HW04-AI-Automa
 
 Reusable skill: [`agent-skills/playwright-matrix-testing/SKILL.md`](agent-skills/playwright-matrix-testing/SKILL.md). The skill video demonstration was skipped at the your request.
 
-Vietnamese recording outline: [`docs/VIDEO_DEMO_GUIDE.md`](docs/VIDEO_DEMO_GUIDE.md).
-Detailed six-minute Vietnamese voice script: [`docs/VIDEO_DEMO_SCRIPT.md`](docs/VIDEO_DEMO_SCRIPT.md).
 
 ## AI use record
 
