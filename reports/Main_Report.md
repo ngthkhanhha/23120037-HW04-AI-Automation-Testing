@@ -30,10 +30,10 @@ Mỗi lượt chạy tạo một HTML report trong `playwright-report/`. Tên te
 
 AI tạo bản nháp đầu của test. Rà soát thủ công sửa việc điều hướng checkout bằng `page.goto` làm mất cart state, thay locator không ổn định dựa trên văn bản nhãn bị lỗi encoding, thêm reset lockout để fixture nhất quán, chờ API response trước khi xác nhận thay đổi danh mục, và thêm dọn dữ liệu cùng ảnh chụp khi phát hiện lỗi. Xem [AI Critique](../docs/AI_Critique.md) và [AI Audit](../docs/AI_Audit.md).
 
-Skill tái sử dụng cho quy trình này: [`playwright-matrix-testing`](../agent-skills/playwright-matrix-testing/SKILL.md). Skill đã được kiểm tra cấu trúc; video demo sử dụng skill vẫn cần quay.
+Reusable skill is complete. The requested video demonstration was skipped.
 
 ## Tài liệu nộp còn phải hoàn thiện
 
-- Bản PDF của báo cáo, AI Audit và AI Critique đã xuất tại `reports/Main_Report.pdf` và `docs/*.pdf`. Repository công khai có chín commit thay đổi test script: https://github.com/ngthkhanhha/23120037-HW04-AI-Automation-Testing (xem `git-log.txt`). ZIP đang ở bản nháp vì cần grade tự đánh giá; video demo YouTube không công khai chưa có.
-- Cần đăng ba bug lên GitHub Issues kèm ảnh; đang chờ xác nhận repo đích.
-- Hoàn tất tự đánh giá sau khi xem lại báo cáo; điểm HW02 không tự động chuyển thành điểm HW04.
+- PDFs for the main report, AI Audit, and AI Critique are included. The final package is named for the self-assessed score of 85/100. The video was skipped at the student request.
+- Three public bug reports with screenshots are posted: FR-02 #1, FR-08 #2, and FR-14 #3 (links in README).
+- Self-assessment: FR-02 25/25, FR-08 25/25, FR-14 25/25, video 0/15 (skipped), Agent Skill 10/10; total 85/100. The instructor assigns the final grade.

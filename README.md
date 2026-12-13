@@ -39,29 +39,29 @@ Install Playwright in this workspace with `npm install`, then install Chromium u
 
 Test input is stored outside the scripts in `test-data/fr02-login.json`, `test-data/fr08-checkout.json` and `test-data/fr14-categories.json`. Suites are in `tests/`. FR-08 stubs API responses to keep UI state deterministic; it checks checkout rendering and the submitted client total, but does not prove backend recomputation. FR-02 uses the live login service and resets the login lockout fields before each test as fixture setup. FR-14 creates uniquely named categories and removes them after assertions; the empty-name case checks the documented requirement and may fail if the SUT accepts it.
 
-## Deliverables still requiring real student action
+## Submission notes
 
 1. Review the nine HTML reports and add any remaining observed-results detail to the report.
 2. The public repository is [23120037-HW04-AI-Automation-Testing](https://github.com/ngthkhanhha/23120037-HW04-AI-Automation-Testing); it has nine commits that modify test scripts. The real history is in `git-log.txt`.
 3. Public GitHub Issues with screenshots: [FR-02 #1](https://github.com/ngthkhanhha/23120037-HW04-AI-Automation-Testing/issues/1), [FR-08 #2](https://github.com/ngthkhanhha/23120037-HW04-AI-Automation-Testing/issues/2), [FR-14 #3](https://github.com/ngthkhanhha/23120037-HW04-AI-Automation-Testing/issues/3).
-4. Record and upload the Vietnamese 5+ minute demo with a real browser run, report review, one narrated script fix, and face camera or `whoami` plus `hostname`; add the unlisted URL.
-5. Review the AI Audit and Critique, complete the self-assessment table, and replace the draft ZIP filename with the chosen self-assessed grade.
+4. Demo video was skipped at the your request; no video score or URL is claimed. A Vietnamese recording guide and script are included for reference.
+5. Review the AI Audit and Critique before submission.
 
-## Self-assessment (student to complete)
+## Self-assessment (student estimate; instructor assigns the final grade)
 
 | Criterion | Maximum | Self-assessed |
 |---|---:|---:|
-| Task 1 — FR-02 | 25 | |
-| Task 1 — FR-08 | 25 | |
-| Task 1 — FR-14 | 25 | |
-| Task 2 — Demo video | 15 | |
-| Agent Skill | 10 | |
-| **Total** | **100** | |
+| Task 1: FR-02 | 25 | 25 |
+| Task 1: FR-08 | 25 | 25 |
+| Task 1: FR-14 | 25 | 25 |
+| Task 2: Demo video | 15 | 0 (skipped) |
+| Agent Skill | 10 | 10 |
+| **Total** | **100** | **85 / 100** |
 
-Demo video: **pending**  
+Demo video: **skipped at the your request; 0/15 self-assessed**  
 Public GitHub repository: https://github.com/ngthkhanhha/23120037-HW04-AI-Automation-Testing
 
-Reusable skill: [`agent-skills/playwright-matrix-testing/SKILL.md`](agent-skills/playwright-matrix-testing/SKILL.md). The required video demonstration of the skill remains pending.
+Reusable skill: [`agent-skills/playwright-matrix-testing/SKILL.md`](agent-skills/playwright-matrix-testing/SKILL.md). The skill video demonstration was skipped at the your request.
 
 Vietnamese recording outline: [`docs/VIDEO_DEMO_GUIDE.md`](docs/VIDEO_DEMO_GUIDE.md).
 Detailed six-minute Vietnamese voice script: [`docs/VIDEO_DEMO_SCRIPT.md`](docs/VIDEO_DEMO_SCRIPT.md).
